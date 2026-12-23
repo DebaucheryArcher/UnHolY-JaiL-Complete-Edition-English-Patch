@@ -4,7 +4,7 @@
 
 This unofficial patch translates Marianne’s escape from the dungeon into English. It includes the prologue, story, endings, in-game interface, 42 gallery captions and 177 room and passage labels.
 
-You’ll need your own copy of the Japanese **Complete Edition 1.21**, Windows PowerShell 5.1 and a writable local game folder.
+You’ll need your own copy of the Japanese **Complete Edition 1.21**.
 
 ## Installation
 
