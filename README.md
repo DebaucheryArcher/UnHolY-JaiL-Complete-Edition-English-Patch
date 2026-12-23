@@ -12,8 +12,8 @@ Close the game and choose **one** method. Both install the same English translat
 
 | Download | What you need |
 | --- | --- |
-| [**Online installer**](https://github.com/DebaucheryArcher/UnHolY-JaiL-Complete-Edition-English-Patch/raw/refs/heads/main/UnHolY_JaiL_EN_Online.bat) | One BAT file and an internet connection for the first download (about 3.6 MB) |
-| [**Offline installer**](https://github.com/DebaucheryArcher/UnHolY-JaiL-Complete-Edition-English-Patch/raw/refs/heads/main/Downloads/UnHolY_JaiL_121_English_v1.0.0.zip) | One ZIP file (3 MB). No internet connection needed during installation. |
+| [**Online installer (BAT)**](https://github.com/DebaucheryArcher/UnHolY-JaiL-Complete-Edition-English-Patch/releases/download/v1.0.0/UnHolY_JaiL_EN_Online.bat) | One BAT file and an internet connection for the first download (about 3.6 MB) |
+| [**Offline installer (ZIP)**](https://github.com/DebaucheryArcher/UnHolY-JaiL-Complete-Edition-English-Patch/releases/download/v1.0.0-offline/UnHolY_JaiL_121_English_v1.0.0.zip) | One ZIP file (3 MB). No internet connection needed during installation. |
 
 ### Online
 
