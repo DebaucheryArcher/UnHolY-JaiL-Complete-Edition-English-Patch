@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/README.txt
+!/Guide_EN.html
+!/Install_EN.bat
+!/Patch/
+/Patch/*
+!/Patch/Text121.bin
+!/Patch/UI121.bin
