@@ -35,8 +35,6 @@ The first room should read **Dungeon A-1** beside **PLACE**. Keep the installer 
 
 The window menu stays in Japanese for compatibility. Open `Guide_EN.html` in your browser for English menu descriptions, controls and a room index. **Esc closes the game immediately.** To return to the title screen during play, press **P** and then **Backspace**.
 
-Some scenes involving young characters use non-explicit plot summaries. The original Japanese manual is unchanged.
-
 ## Updates and removal
 
 Keep the `.bak` and `.sha256` files in the game folder for updates and rollback. The installer leaves your progress intact.
